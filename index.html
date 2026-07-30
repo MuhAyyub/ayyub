@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Water Quality Monitoring</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#0b1f33;
+    color:white;
+}
+
+header{
+    background:#0077b6;
+    padding:20px;
+    text-align:center;
+}
+
+.container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:20px;
+}
+
+.card{
+    background:#16324f;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 2px 8px rgba(0,0,0,0.3);
+}
+
+.value{
+    font-size:32px;
+    color:#00ff99;
+    font-weight:bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>WATER QUALITY MONITORING SYSTEM</h1>
+<h3>PLTU BOSOWA ENERGI</h3>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>Fresh Tank I</h2>
+<div class="value">68.3%</div>
+</div>
+
+<div class="card">
+<h2>Fresh Tank II</h2>
+<div class="value">68.9%</div>
+</div>
+
+<div class="card">
+<h2>SWRO Conductivity</h2>
+<div class="value">749.5 µS/cm</div>
+</div>
+
+<div class="card">
+<h2>Mixed Bed Conductivity</h2>
+<div class="value">0.055 µS/cm</div>
+</div>
+
+</div>
+
+</body>
+</html>
